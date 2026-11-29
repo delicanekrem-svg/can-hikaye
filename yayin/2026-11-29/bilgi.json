@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-11-29",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 45,
+      "dosya": "Edison and phonograph edit1.jpg",
+      "tarih": "29 KASIM 1877",
+      "baslik": "Thomas Edison geliştirdiği fonograf cihazını ilk kez tanıttı.",
+      "aciklama": "Ses kaydı ve dinleme imkanı sunan bu buluş ses teknolojisinde yeni bir çığır açtı.",
+      "kaynak": "Görsel: Levin C. Handy · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Thomas Edison demonstrates his phonograph for the first time.",
+      "yil": 1877,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 36,
+      "dosya": "The Beatles 1963 Dezo Hoffman Capitol Records press photo 2.jpg",
+      "tarih": "29 KASIM 1963",
+      "baslik": "The Beatles grubunun unutulmaz şarkısı Birleşik Krallık'ta yayımlandı.",
+      "aciklama": "Romantik sözleriyle kalpleri fetheden I Want to Hold Your Hand dinleyicilerle buluştu.",
+      "kaynak": "Görsel: Dezo Hoffmann, Distributed by Capitol Records · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "\"I Want to Hold Your Hand\", recorded on October 17, 1963, is released by the Beatles in the United Kingdom.",
+      "yil": 1963,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
