@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-11-30",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 11,
+      "dosya": "Michael Jackson 1983 (3x4 cropped) (contrast).jpg",
+      "tarih": "30 KASIM 1982",
+      "baslik": "Michael Jackson'in Thriller albümü yayınlandı.",
+      "aciklama": "Dünya tarihinin en çok satan albümü müzikseverlerle buluştu.",
+      "kaynak": "Görsel: Matthew Rolston; Distributed by Epic Records · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Dünya'nın bugüne kadar en çok satan albümü, Michael Jackson imzalı Thriller yayınlandı.",
+      "yil": 1982,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 17,
+      "dosya": "The Who's Tommy (5171688334) (cropped).jpg",
+      "tarih": "30 KASIM 1979",
+      "baslik": "Pink Floyd'un The Wall albümü çıktı.",
+      "aciklama": "Kült rock opera albümü müzik dünyasında yerini aldı.",
+      "kaynak": "Görsel: Kolin Toney from Crystal River, FL, USA · CC BY-SA 2.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "The Wall, a rock opera and concept album by the English band Pink Floyd, was first released.",
+      "yil": 1979,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:The_Who%27s_Tommy_(5171688334)_(cropped).jpg",
+      "lisans": "CC BY-SA 2.0"
+    }
+  }
+}
