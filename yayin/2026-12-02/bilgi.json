@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-02",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 6,
+      "dosya": "King Camp Gillette.jpg",
+      "tarih": "2 ARALIK 1901",
+      "baslik": "Jiletin patenti alındı.",
+      "aciklama": "King Camp Gillette tarafından jiletin patenti alındı.",
+      "kaynak": "Görsel: Benjamin Joseph Falk · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "King Camp Gillette tarafından jiletin patenti alındı.",
+      "yil": 1901,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:King_Camp_Gillette.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 26,
+      "dosya": "Flag-hoisting at the Union Declaration.jpg",
+      "tarih": "2 ARALIK 1971",
+      "baslik": "Birleşik Arap Emirlikleri kuruldu.",
+      "aciklama": "Birleşik Arap Emirlikleri'nin birliği ve bağımsızlığı ilan edildi.",
+      "kaynak": "Görsel: National Archives of the United Arab… · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "The union and independence of the United Arab Emirates was formally proclaimed at Union House in Dubai, with Sheikh Zayed Al Nahyan (pictured) taking office as the inaugural president.",
+      "yil": 1971,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Flag-hoisting_at_the_Union_Declaration.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
