@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-01",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 10,
+      "dosya": "Mount Nemrut - East Terrace (4961323529).jpg",
+      "tarih": "1 ARALIK 1954",
+      "baslik": "Adıyaman ve Sakarya Türkiye'nin yeni illeri oldu.",
+      "aciklama": "Güneydoğu ve Marmara'nın bu iki köklü kenti il statüsüne kavuştu.",
+      "kaynak": "Görsel: Klearchos Kapoutsis from Santorini, Greece · CC BY 2.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Adıyaman ve Sakarya il oldu.",
+      "yil": 1954,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Mount_Nemrut_-_East_Terrace_(4961323529).jpg",
+      "lisans": "CC BY 2.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 25,
+      "dosya": "Rodgers & Hammerstein 1948 NYWT&S.jpg",
+      "tarih": "1 ARALIK 1958",
+      "baslik": "Flower Drum Song müzikali Broadway'de prömiyerini yaptı.",
+      "aciklama": "Efsanevi ikili Rodgers ve Hammerstein'ın eseri tiyatroseverlerle buluştu.",
+      "kaynak": "Görsel: Al Aumuller, World Telegram staff… · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "The musical Flower Drum Song by Rodgers and Hammerstein premiered on Broadway.",
+      "yil": 1958,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Rodgers_%26_Hammerstein_1948_NYWT%26S.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
