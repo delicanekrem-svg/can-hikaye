@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-04",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 6,
+      "dosya": "Bahnhofsfront-Istanbul-Sirkeci retouched.jpg",
+      "tarih": "4 ARALIK 1955",
+      "baslik": "Turkiye'de ilk elektrikli tren calismaya basladi.",
+      "aciklama": "Istanbul'da Sirkeci Garı ile Halkalı arasında ilk elektrikli tren seferleri basladı.",
+      "kaynak": "Görsel: Bahnhofsfront-Istanbul-Sirkeci.jpg: Martin… · CC BY-SA 2.5 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Türkiye'de ilk elektrikli tren, İstanbul'da Sirkeci Garı - Halkalı Tren İstasyonu arasında çalışmaya başladı.",
+      "yil": 1955,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Bahnhofsfront-Istanbul-Sirkeci_retouched.jpg",
+      "lisans": "CC BY-SA 2.5"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 7,
+      "dosya": "Elvis Presley promoting Jailhouse Rock.jpg",
+      "tarih": "4 ARALIK 1956",
+      "baslik": "Muzik dunyasinin efsaneleri bir arada bulustu.",
+      "aciklama": "Elvis Presley, Jerry Lee Lewis, Carl Perkins ve Johnny Cash stüdyoda bir araya geldi.",
+      "kaynak": "Görsel: Metro-Goldwyn-Mayer, Inc. Reproduction… · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Million Dollar Quartet (Elvis Presley, Jerry Lee Lewis, Carl Perkins ve Johnny Cash) Sun Studio'da, ilk ve son kez bir araya geldi.",
+      "yil": 1956,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
