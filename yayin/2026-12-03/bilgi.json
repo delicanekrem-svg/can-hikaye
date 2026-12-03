@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-03",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 33,
+      "dosya": "Heart transplant pioneer Barnard here on Visit (FL61733185).jpg",
+      "tarih": "3 ARALIK 1967",
+      "baslik": "İnsan üzerinde ilk başarılı kalp nakli gerçekleştirildi.",
+      "aciklama": "Dr. Christiaan Barnard başkanlığındaki cerrahi ekip tıp tarihine geçen ameliyatı tamamladı.",
+      "kaynak": "Görsel: IPPA photographer · CC BY 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Cardiac surgeon Christiaan Barnard (pictured) performed the first successful human heart transplant on Louis Washkansky at Groote Schuur Hospital in Cape Town, South Africa.",
+      "yil": 1967,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Heart_transplant_pioneer_Barnard_here_on_Visit_(FL61733185).jpg",
+      "lisans": "CC BY 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 32,
+      "dosya": "Elvis Presley promoting Jailhouse Rock.jpg",
+      "tarih": "3 ARALIK 1968",
+      "baslik": "Elvis Presley yedi yıl aradan sonra ilk canlı konserini verdi.",
+      "aciklama": "Efsanevi sanatçının televizyonda yayımlanan özel konseri müzik dünyasında büyük yankı uyandırdı.",
+      "kaynak": "Görsel: Metro-Goldwyn-Mayer, Inc. Reproduction… · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "American singer Elvis Presley's first television special and first live performance in seven years, Singer Presents ... Elvis, was broadcast by NBC.",
+      "yil": 1968,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
