@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-05",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 14,
+      "dosya": "TaiIDEF2015 (9).JPG",
+      "tarih": "5 ARALIK 2016",
+      "baslik": "Türkiye'ye ait Göktürk-1 uydusu uzaya fırlatıldı.",
+      "aciklama": "Yüksek çözünürlüklü gözlem uydusu Fransız Guyanası'ndan başarıyla fırlatıldı.",
+      "kaynak": "Görsel: CeeGee · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Türkiye'ye ait Göktürk-1 uydusu, Fransız Guyanası'ndan fırlatıldı.",
+      "yil": 2016,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:TaiIDEF2015_(9).JPG",
+      "lisans": "CC BY-SA 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 53,
+      "dosya": "20140621 NHSO Reeve's Concert-181.jpg",
+      "tarih": "5 ARALIK 1895",
+      "baslik": "New Haven Senfoni Orkestrası ilk konserini verdi.",
+      "aciklama": "Connecticut merkezli köklü senfoni orkestrası ilk dinletisini gerçekleştirdi.",
+      "kaynak": "Görsel: New Haven Symphony · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "New Haven Symphony Orchestra of Connecticut performs its first concert.",
+      "yil": 1895,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:20140621_NHSO_Reeve%27s_Concert-181.jpg",
+      "lisans": "CC BY-SA 4.0"
+    }
+  }
+}
