@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-06",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 1,
+      "dosya": "Britannica 1st ed.jpg",
+      "tarih": "6 ARALIK 1768",
+      "baslik": "Encyclopedia Britannica ilk kez yayımlandı.",
+      "aciklama": "Dünyanın en uzun süredir yayımlanan İngilizce genel kültür ansiklopedisinin ilk baskısı yapıldı.",
+      "kaynak": "Görsel · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Encyclopedia Britannica'nın ilk baskısı yapıldı.",
+      "yil": 1768,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Britannica_1st_ed.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 25,
+      "dosya": "Nofretete Neues Museum.jpg",
+      "tarih": "6 ARALIK 1912",
+      "baslik": "Antik Mısır'ın simgelerinden Nefertiti Büstü bulundu.",
+      "aciklama": "Mısır'daki Amarna kazılarında gün ışığına çıkarılan ünlü büst daha sonra Almanya'ya götürüldü.",
+      "kaynak": "Görsel: Philip Pikart · CC BY-SA 3.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "The Nefertiti Bust, listed among the \"Top 10 Plundered Artifacts\" by Time, was found in Amarna, Egypt, before being taken to Germany.",
+      "yil": 1912,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "lisans": "CC BY-SA 3.0"
+    }
+  }
+}
