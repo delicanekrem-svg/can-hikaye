@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-08",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "London Skyline (125508655).jpeg",
+      "tarih": "8 ARALIK 1868",
+      "baslik": "İlk ışıklı trafik lambaları Londra'da hizmete girdi.",
+      "aciklama": "Günlük hayatı kökten değiştiren ilk ışıklı trafik lambaları Londra'da kullanılmaya başlandı.",
+      "kaynak": "Görsel: Ilya Grigorik · CC BY-SA 3.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "İlk ışıklı trafik lambaları, Londra'da kullanılmaya başlandı.",
+      "yil": 1868,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+      "lisans": "CC BY-SA 3.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 3,
+      "dosya": "Gustaf V färgfoto.jpg",
+      "tarih": "8 ARALIK 1907",
+      "baslik": "V. Gustav İsveç tahtına çıktı.",
+      "aciklama": "İsveç Kralı V. Gustav tahtı devralarak uzun sürecek saltanatına başladı.",
+      "kaynak": "Görsel · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "V. Gustav, İsveç tahtında çıktı.",
+      "yil": 1907,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Gustaf_V_f%C3%A4rgfoto.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
