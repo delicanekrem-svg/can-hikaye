@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-09",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 22,
+      "dosya": "La Fronde - 1er janvier 1898 page 1.jpg",
+      "tarih": "9 ARALIK 1897",
+      "baslik": "Marguerite Durand feminist gazete La Fronde'u kurdu.",
+      "aciklama": "Fransız gazeteci ve süfrajet Durand, öncü yayın organı La Fronde'u Paris'te yayımlamaya başladı.",
+      "kaynak": "Görsel: collective work · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
+      "yil": 1897,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:La_Fronde_-_1er_janvier_1898_page_1.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 9,
+      "dosya": "Nâzım Hikmet, Berlin 1956 (1).jpg",
+      "tarih": "9 ARALIK 1995",
+      "baslik": "Nâzım Hikmet heykeli Ankara'daki Atatürk Kültür Merkezi'ne yerleştirildi.",
+      "aciklama": "Şairin Rüzgâra Karşı Yürüyen Adam heykeli düzenlenen resmî törenle kültür merkezinin bahçesine kondu.",
+      "kaynak": "Görsel: Hans-Joachim Koch · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Nâzım Hikmet'in \"Rüzgâra Karşı Yürüyen Adam\" heykeli, Kültür Bakanı Fikri Sağlar’ın da katıldığı törenle Ankara Atatürk Kültür Merkezi bahçesine yerleştirildi.",
+      "yil": 1995,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956_(1).jpg",
+      "lisans": "CC BY-SA 4.0"
+    }
+  }
+}
