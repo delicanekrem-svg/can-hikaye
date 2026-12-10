@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-10",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 41,
+      "dosya": "1971 First Edition Encyclopaedia Britannica Facsimile Set.jpg",
+      "tarih": "10 ARALIK 1768",
+      "baslik": "Encyclopædia Britannica'nın ilk baskısı yayımlandı.",
+      "aciklama": "Edinburgh'da hazırlanan ünlü ansiklopedi üç cilt halinde okuyucuyla buluştu.",
+      "kaynak": "Görsel: MichaelBdN · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "The first edition of the Encyclopædia Britannica was released in Edinburgh.",
+      "yil": 1768,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:1971_First_Edition_Encyclopaedia_Britannica_Facsimile_Set.jpg",
+      "lisans": "CC BY-SA 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 34,
+      "dosya": "Vincenzo Laviosa - Duke and Duchess of Windsor - Google Art Project (cropped).jpg",
+      "tarih": "10 ARALIK 1936",
+      "baslik": "Kral VIII. Edward aşkı için tahttan çekildi.",
+      "aciklama": "Wallis Simpson ile evlenebilmek amacıyla İngiltere tahtından feragat belgesini imzaladı.",
+      "kaynak": "Görsel: Attributed to Angelo Laviosa / Formerly… · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Edward VIII, desiring to marry the American socialite Wallis Simpson against widespread British opposition, signed the instrument of abdication to renounce the throne in favour of his brother George VI.",
+      "yil": 1936,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Vincenzo_Laviosa_-_Duke_and_Duchess_of_Windsor_-_Google_Art_Project_(cropped).jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
