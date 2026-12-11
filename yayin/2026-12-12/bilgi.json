@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-12",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 1,
+      "dosya": "Guglielmo Marconi.jpg",
+      "tarih": "12 ARALIK 1901",
+      "baslik": "Guglielmo Marconi telsiz-telgraf ile ilk transatlantik mesajı iletti.",
+      "aciklama": "İtalyan mucit, geliştirdiği sistemle Birleşik Krallık'tan okyanus aşırı ilk sinyali gönderdi.",
+      "kaynak": "Görsel: Pach Brothers · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "İtalyan mucit Guglielmo Marconi, telsiz-telgraf sistemini geliştirdi ve Birleşik Krallık'tan Atlantik aşırı ilk mesajını gönderdi.",
+      "yil": 1901,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 3,
+      "dosya": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",
+      "tarih": "12 ARALIK 1913",
+      "baslik": "Çalınan Mona Lisa tablosu Floransa'da bulundu.",
+      "aciklama": "Louvre Müzesi'nden iki yıl önce çalınan başyapıt, İtalya'da yeniden gün yüzüne çıkarıldı.",
+      "kaynak": "Görsel: Leonardo da Vinci · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "1911 yılında Louvre Müzesi'nden çalınıp kaybolan Mona Lisa tablosu, Floransa'da bulundu.",
+      "yil": 1913,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
