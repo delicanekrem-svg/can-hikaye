@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-13",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 3,
+      "dosya": "Tesaabroller.JPG",
+      "tarih": "13 ARALIK 1937",
+      "baslik": "İlk seloteyp satışa sunuldu.",
+      "aciklama": "Günlük hayatı ve ambalaj dünyasını kolaylaştıran yapışkan bant piyasaya çıktı.",
+      "kaynak": "Görsel: muellercrtp · CC BY-SA 2.5 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "İlk seloteyp satışa sunuldu.",
+      "yil": 1937,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Tesaabroller.JPG",
+      "lisans": "CC BY-SA 2.5"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 23,
+      "dosya": "Portrait of George Gershwin LCCN2004662906.jpg",
+      "tarih": "13 ARALIK 1928",
+      "baslik": "George Gershwin'in ünlü eseri ilk kez seslendirildi.",
+      "aciklama": "Caz esintili An American in Paris, New York'taki Carnegie Hall'da prömiyerini yaptı.",
+      "kaynak": "Görsel: Carl Van Vechten · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+      "yil": 1928,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662906.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
