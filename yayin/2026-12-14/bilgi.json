@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-14",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 1,
+      "dosya": "Max Planck by Hugo Erfurth 1938cr - restoration1.jpg",
+      "tarih": "14 ARALIK 1900",
+      "baslik": "Max Planck kuantum teorisini sundu.",
+      "aciklama": "Ünlü bilim insanı, modern fiziğin temelini oluşturan kuramını Berlin Fizik Birliği'ne tanıttı.",
+      "kaynak": "Görsel: Hugo Erfurth · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Bilim insanı Max Planck, kuantum teorisini Berlin Fizik Birliği'ne sundu.",
+      "yil": 1900,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 55,
+      "dosya": "Mrs. Elizabeth Schuyler Hamilton.jpg",
+      "tarih": "14 ARALIK 1780",
+      "baslik": "Alexander Hamilton ile Elizabeth Schuyler evlendi.",
+      "aciklama": "Çiftin nikâh töreni New York'un Albany kentinde yer alan Schuyler Malikanesi'nde yapıldı.",
+      "kaynak": "Görsel: Ralph Earl · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York.",
+      "yil": 1780,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Mrs._Elizabeth_Schuyler_Hamilton.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
