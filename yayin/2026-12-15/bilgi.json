@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-15",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 20,
+      "dosya": "Üsküdar Metro İstasyonu M5 2024.jpg",
+      "tarih": "15 ARALIK 2017",
+      "baslik": "İstanbul'da Türkiye'nin ilk sürücüsüz metro hattı hizmete açıldı.",
+      "aciklama": "M5 hattının Üsküdar ile Yamanevler arasındaki ilk etabı yolcularla buluştu.",
+      "kaynak": "Görsel: Kayra · CC BY 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Türkiye'nin ilk sürücüsüz metro hattı olan İstanbul'daki M5 (Üsküdar - Çekmeköy) Metro Hattının ilk etabı olan Üsküdar - Yamanevler etabı hizmete açıldı.",
+      "yil": 2017,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:%C3%9Csk%C3%BCdar_Metro_%C4%B0stasyonu_M5_2024.jpg",
+      "lisans": "CC BY 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 8,
+      "dosya": "Poster - Gone With the Wind 01.jpg",
+      "tarih": "15 ARALIK 1939",
+      "baslik": "Sinema tarihinin unutulmaz yapımı Rüzgâr Gibi Geçti prömiyerini yaptı.",
+      "aciklama": "Büyük aşk hikâyesini anlatan efsanevi film Atlanta'da izleyicilerle buluştu.",
+      "kaynak": "Görsel: Armando Seguso · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Rüzgâr Gibi Geçti filmi, Atlanta'da (ABD) gösterime girdi.",
+      "yil": 1939,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Poster_-_Gone_With_the_Wind_01.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
