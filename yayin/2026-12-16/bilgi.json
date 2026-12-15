@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-16",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 27,
+      "dosya": "Beatrix Potter by King cropped.jpg",
+      "tarih": "16 ARALIK 1901",
+      "baslik": "Beatrix Potter Tavşan Peter'ın Hikayesi kitabını kendisi yayımladı.",
+      "aciklama": "Yayınevlerinden ret cevabı alan yazar, ilk etapta 250 adetlik özel bir baskı hazırladı.",
+      "kaynak": "Görsel: Charles G.Y. King · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "English writer Beatrix Potter (pictured) privately published 250 copies of The Tale of Peter Rabbit after several publishers' rejections.",
+      "yil": 1901,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Beatrix_Potter_by_King_cropped.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 16,
+      "dosya": "Osman Hamdi Bey - The Tortoise Trainer - Google Art Project.jpg",
+      "tarih": "16 ARALIK 1990",
+      "baslik": "Kaplumbağa Terbiyecisi tablosu rekor bir fiyatla satıldı.",
+      "aciklama": "Osman Hamdi Bey'in ünlü eseri, açık artırmada 1 milyar 750 milyon liraya alıcı buldu.",
+      "kaynak": "Görsel: Osman Hamdi Bey · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Osman Hamdi Bey'in \"Kaplumbağa Terbiyecisi\" adlı tablosu rekor fiyatla satıldı: 1 milyar 750 milyon lira.",
+      "yil": 1990,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
