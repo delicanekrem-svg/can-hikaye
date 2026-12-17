@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-17",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 3,
+      "dosya": "First flight3.jpg",
+      "tarih": "17 ARALIK 1903",
+      "baslik": "Wright Kardeşler motorlu uçakla ilk uçuşu gerçekleştirdi.",
+      "aciklama": "Wright Flyer Kitty Hawk semalarında havalanarak modern havacılığın kapılarını açtı.",
+      "kaynak": "Görsel: John T. Daniels · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Wright Kardeşler, benzin motorlu uçakları Wright Flyer ile Kitty Hawk'ta (Kuzey Karolina) ilk uçuşu gerçekleştirdi: uçuş mesafesi 37 m, uçuş süresi 12 saniye.",
+      "yil": 1903,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:First_flight3.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "Franz Schubert by Wilhelm August Rieder 1875.jpg",
+      "tarih": "17 ARALIK 1865",
+      "baslik": "Franz Schubert'in Bitmemiş Senfonisi ilk kez seslendirildi.",
+      "aciklama": "Avusturyalı bestecinin ölümsüz eseri dinleyicilerle ilk kez buluştu.",
+      "kaynak": "Görsel: Wilhelm August Rieder · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Franz Schubert'in, Bitmemiş Senfonisi ilk kez seslendirildi.",
+      "yil": 1865,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
