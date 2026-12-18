@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-18",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 12,
+      "dosya": "TaiIDEF2015 (8).JPG",
+      "tarih": "18 ARALIK 2012",
+      "baslik": "Türkiye'nin keşif uydusu Göktürk-2 uzaya fırlatıldı.",
+      "aciklama": "TÜBİTAK UZAY ve TAI iş birliğiyle geliştirilen yerli uydu başarıyla yörüngesine gönderildi.",
+      "kaynak": "Görsel: CeeGee · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Türkiye'ye ait keşif uydusu Göktürk-2, Çin'deki Jiguan Fırlatma Üssü'nden uzaya fırlatıldı.",
+      "yil": 2012,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:TaiIDEF2015_(8).JPG",
+      "lisans": "CC BY-SA 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "KC Ballet NUTCRACKER (9344097086).jpg",
+      "tarih": "18 ARALIK 1892",
+      "baslik": "Çaykovski'nin Fındıkkıran balesi ilk kez sahnelendi.",
+      "aciklama": "Dünyaca ünlü klasik bale eseri Sankt-Peterburg'da izleyicilerle buluştu.",
+      "kaynak": "Görsel: KCBalletMedia · CC BY 2.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Pyotr İlyiç Çaykovski'nin The Nutcracker (Fındıkkıran) adlı balesi, Sankt-Peterburg'da ilk kez sahnelendi.",
+      "yil": 1892,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:KC_Ballet_NUTCRACKER_(9344097086).jpg",
+      "lisans": "CC BY 2.0"
+    }
+  }
+}
