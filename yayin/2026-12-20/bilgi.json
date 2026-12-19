@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-20",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 12,
+      "dosya": "Aerial view of Apple Park dllu.jpg",
+      "tarih": "20 ARALIK 1996",
+      "baslik": "Apple ile NeXT birleşti.",
+      "aciklama": "Bu önemli adım sayesinde Mac OS X işletim sisteminin temelleri atıldı.",
+      "kaynak": "Görsel: Daniel L. Lu · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "NeXT, Apple Computer ile birleşti ve böylece Mac OS X'in doğumuna giden yol açıldı.",
+      "yil": 1996,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg",
+      "lisans": "CC BY-SA 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 42,
+      "dosya": "It's a Wonderful Life (1946 poster).jpeg",
+      "tarih": "20 ARALIK 1946",
+      "baslik": "Şahane Hayat filmi New York'ta ilk kez gösterime girdi.",
+      "aciklama": "Frank Capra imzalı klasik sinema filmi Globe Tiyatrosu'nda seyirciyle buluştu.",
+      "kaynak": "Görsel: \"Copyright 1946 RKO Radio Pictures Inc.\" · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "It's a Wonderful Life premieres at the Globe Theatre in New York to mixed reviews.",
+      "yil": 1946,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:It%27s_a_Wonderful_Life_(1946_poster).jpeg",
+      "lisans": "Public domain"
+    }
+  }
+}
