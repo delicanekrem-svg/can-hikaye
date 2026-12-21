@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-21",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "Marie Curie c1920.jpg",
+      "tarih": "21 ARALIK 1898",
+      "baslik": "Pierre ve Marie Curie radyoaktif radyum elementini keşfetti.",
+      "aciklama": "Curie çiftinin bu tarihi keşfi bilim dünyasında çığır açan bir dönüm noktası oldu.",
+      "kaynak": "Görsel: Henri Manuel · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Pierre Curie ve Marie Curie, radyoaktif radyum elementini keşfettiler.",
+      "yil": 1898,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 6,
+      "dosya": "Shahbanu of Iran.jpg",
+      "tarih": "21 ARALIK 1959",
+      "baslik": "Farah Diba ile İran Şahı Muhammed Rıza Pehlevi evlendi.",
+      "aciklama": "Görkemli bir törenle evlenen Farah Diba, son İran Şahbanusu unvanını aldı.",
+      "kaynak": "Görsel: Ghazarians · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Farah Diba, muhteşem bir törenle, İran Şahı Muhammed Rıza Pehlevi ile evlendi.",
+      "yil": 1959,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Shahbanu_of_Iran.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
