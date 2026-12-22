@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-22",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 8,
+      "dosya": "Otto Hahn 1970.jpg",
+      "tarih": "22 ARALIK 1938",
+      "baslik": "Alman kimyacı Otto Hahn ilk atom çekirdeğini parçaladı.",
+      "aciklama": "Bilim tarihinde çığır açan bu gelişme modern nükleer fizik araştırmalarının önünü açtı.",
+      "kaynak": "Görsel: Basch, [...] / Opdracht Anefo · CC BY-SA 3.0 nl · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Alman kimyacı Otto Hahn tarafından ilk atom çekirdeği patlatıldı.",
+      "yil": 1938,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Otto_Hahn_1970.jpg",
+      "lisans": "CC BY-SA 3.0 nl"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 15,
+      "dosya": "MadonnaO2171023 (97 of 133) (53269593787) (cropped).jpg",
+      "tarih": "22 ARALIK 2000",
+      "baslik": "Madonna ve Guy Ritchie İskoçya'da dünyaevine girdi.",
+      "aciklama": "Müzik dünyasının efsane ismi ile ünlü film yönetmeni masalsı bir düğünle evlendi.",
+      "kaynak": "Görsel: Raph_PH · CC BY 2.0 · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Madonna, film yönetmeni Guy Ritchie ile İskoçya'da evlendi.",
+      "yil": 2000,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+      "lisans": "CC BY 2.0"
+    }
+  }
+}
