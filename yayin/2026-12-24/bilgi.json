@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-24",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 18,
+      "dosya": "NASA-Apollo8-Dec24-Earthrise.jpg",
+      "tarih": "24 ARALIK 1968",
+      "baslik": "Apollo 8 mürettebatı Ay yörüngesine ulaşan ilk insanlar oldu.",
+      "aciklama": "Görevi gerçekleştiren astronotlar Dünya'nın Ay'dan doğuşunu fotoğrafladı.",
+      "kaynak": "Görsel: NASA/Bill Anders · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Apollo 8, with the astronauts Jim Lovell, William Anders and Frank Borman on board, became the first human spaceflight to reach and orbit the Moon (Earthrise pictured).",
+      "yil": 1968,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "Giuseppe Verdi by Giovanni Boldini.jpg",
+      "tarih": "24 ARALIK 1871",
+      "baslik": "Giuseppe Verdi'nin Aida operası ilk kez Kahire'de sahnelendi.",
+      "aciklama": "Süveyş Kanalı'nın açılış kutlamaları için bestelenen ünlü eser seyirciyle buluştu.",
+      "kaynak": "Görsel: Giovanni Boldini · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Giuseppe Verdi'nin Aida adlı operası, Süveyş kanalı'nın açılış kutlamalarında, Kahire'de ilk kez çalındı.",
+      "yil": 1871,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
