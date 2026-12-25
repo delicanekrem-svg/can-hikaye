@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-25",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 11,
+      "dosya": "WorldWideWebAroundWikipedia.png",
+      "tarih": "25 ARALIK 1990",
+      "baslik": "World Wide Web ve HTML teknolojisinin temelleri atıldı.",
+      "aciklama": "Tim Berners-Lee iki bilgisayar arasında ilk hiper metin sunucu bağlantısını gerçekleştirdi.",
+      "kaynak": "Görsel: Chris 73 · CC BY-SA 3.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Tim Berners-Lee; HTML ve World Wide Web'in temellerini attı. İlk defa iki bilgisayar arasında hypertext teknolojisi kullanılarak sunucu bağlantısı gerçekleştirildi.",
+      "yil": 1990,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:WorldWideWebAroundWikipedia.png",
+      "lisans": "CC BY-SA 3.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 56,
+      "dosya": "RichardWagner.jpg",
+      "tarih": "25 ARALIK 1870",
+      "baslik": "Richard Wagner'in Siegfried Idyll adlı eseri ilk kez seslendirildi.",
+      "aciklama": "Ünlü bestecinin oda orkestrası için yazdığı senfonik şiir dinleyicilerle buluştu.",
+      "kaynak": "Görsel: Franz Hanfstaengl · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Wagner's Siegfried Idyll is first performed.",
+      "yil": 1870,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
