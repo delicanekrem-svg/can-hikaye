@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-26",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 0,
+      "dosya": "Marie Curie c1920.jpg",
+      "tarih": "26 ARALIK 1898",
+      "baslik": "Marie ve Pierre Curie radyumu keşfetti.",
+      "aciklama": "İki ünlü bilim insanı radyumu bulduklarını dünyaya ilan etti.",
+      "kaynak": "Görsel: Henri Manuel · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Marie Curie ve Pierre Curie, radyumu keşfettiklerini ilan ettiler. Curie'ler, 1903'te bu buluşlarıyla Nobel Fizik Ödülünü aldılar.",
+      "yil": 1898,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 30,
+      "dosya": "William Shakespeare by John Taylor, edited.jpg",
+      "tarih": "26 ARALIK 1606",
+      "baslik": "Kral Lear oyunu ilk kez sahnelendi.",
+      "aciklama": "William Shakespeare'in ölümsüz trajedisi Kral Lear ilk kez seyirciyle buluştu.",
+      "kaynak": "Görsel: Attributed to John Taylor · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
+      "yil": 1606,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
