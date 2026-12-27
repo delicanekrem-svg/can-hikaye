@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-27",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 1,
+      "dosya": "HMSBeagle.jpg",
+      "tarih": "27 ARALIK 1831",
+      "baslik": "Charles Darwin'in keşif yolculuğu başladı.",
+      "aciklama": "Ünlü doğa bilimcinin tarihe geçen Beagle gemisi yolculuğu bugün resmen başladı.",
+      "kaynak": "Görsel: Owen Stanley · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "İngiliz doğa bilimci Charles Darwin'in içinde olduğu \"Beagle\" adlı keşif gemisi yola koyuldu.",
+      "yil": 1831,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:HMSBeagle.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 56,
+      "dosya": "Show Boat.jpg",
+      "tarih": "27 ARALIK 1927",
+      "baslik": "İlk Amerikan müzikali Broadway'de sahnelendi.",
+      "aciklama": "Kültür ve sanat dünyasına damga vuran unutulmaz eser izleyiciyle buluştu.",
+      "kaynak": "Görsel: T.B. Harms Co. · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Kern and Hammerstein's musical play Show Boat, considered to be the first true American musical play, opens at the Ziegfeld Theatre on Broadway.",
+      "yil": 1927,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Show_Boat.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
