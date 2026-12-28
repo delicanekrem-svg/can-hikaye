@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-28",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 0,
+      "dosya": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+      "tarih": "28 ARALIK 1612",
+      "baslik": "Galileo Galilei, Neptün'ü gözlemleyen ilk astronom oldu.",
+      "aciklama": "Gökbilimci Galileo Galilei, Neptün'ü gezegen olarak fark edemese de ilk kez gözlemledi.",
+      "kaynak": "Görsel: Justus Sustermans · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Galileo Galilei, Neptün'ü keşfeden ilk astronom oldu. Fakat yanlışlıkla onu bir yıldız olarak tanımladı.",
+      "yil": 1612,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 5,
+      "dosya": "Edmond Rostand en habit vert 01.jpg",
+      "tarih": "28 ARALIK 1897",
+      "baslik": "Cyrano de Bergerac oyunu Paris'te sahnelendi.",
+      "aciklama": "Edmond Rostand'ın unutulmaz romantik eseri Cyrano de Bergerac izleyiciyle buluştu.",
+      "kaynak": "Görsel: Léopold-Émile Reutlinger · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Edmond Rostand'ın yazdığı \"Cyrano de Bergerac\" adlı oyun Paris'te gösterime girdi.",
+      "yil": 1897,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Edmond_Rostand_en_habit_vert_01.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
