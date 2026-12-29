@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-29",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 8,
+      "dosya": "Yılmaz Büyükerşen wax Museum (Yaşar Kemal).jpg",
+      "tarih": "29 ARALIK 1992",
+      "baslik": "Kültür ve Sanat Büyük Ödülü Yaşar Kemal'e verildi.",
+      "aciklama": "Usta yazar, edebiyata kattığı eşsiz değer dolayısıyla prestijli ödüle layık görüldü.",
+      "kaynak": "Görsel: Nedim Ardoğa · CC BY-SA 4.0 · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Kültür ve Sanat Büyük Ödülü, yazar Yaşar Kemal'e verildi.",
+      "yil": 1992,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Y%C4%B1lmaz_B%C3%BCy%C3%BCker%C5%9Fen_wax_Museum_(Ya%C5%9Far_Kemal).jpg",
+      "lisans": "CC BY-SA 4.0"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 17,
+      "dosya": "Demille - c1920 (3x4 cropped).JPG",
+      "tarih": "29 ARALIK 1913",
+      "baslik": "Hollywood'un ilk uzun metrajlı filminin çekimlerine başlandı.",
+      "aciklama": "Yönetmen Cecil B. DeMille, The Squaw Man filmiyle sinema tarihinde yeni bir dönem açtı.",
+      "kaynak": "Görsel: Albert Witzel · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
+      "yil": 1913,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Demille_-_c1920_(3x4_cropped).JPG",
+      "lisans": "Public domain"
+    }
+  }
+}
