@@ -1,0 +1,33 @@
+{
+  "tarih": "2026-12-30",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 4,
+      "dosya": "Studio portrait photograph of Edwin Powell Hubble (cropped).JPG",
+      "tarih": "30 ARALIK 1924",
+      "baslik": "Edwin Hubble, Samanyolu dışındaki galaksileri keşfettiğini açıkladı.",
+      "aciklama": "Amerikalı astronom, evrenin bilinen sınırlarını kökten değiştiren tarihi keşfini paylaştı.",
+      "kaynak": "Görsel: Johan Hagemeyer · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Amerikalı astronom Edwin Hubble, evrende Samanyolu'ndan başka galaksiler de olduğunu açıkladı.",
+      "yil": 1924,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 4,
+      "dosya": "Studio portrait photograph of Edwin Powell Hubble (cropped).JPG",
+      "tarih": "30 ARALIK 1924",
+      "baslik": "Edwin Hubble, Samanyolu dışındaki galaksileri keşfettiğini açıkladı.",
+      "aciklama": "Amerikalı astronom, evrenin bilinen sınırlarını kökten değiştiren tarihi keşfini paylaştı.",
+      "kaynak": "Görsel: Johan Hagemeyer · Public domain · Wikimedia Commons",
+      "sablon": "gazete",
+      "olay": "Amerikalı astronom Edwin Hubble, evrende Samanyolu'ndan başka galaksiler de olduğunu açıkladı.",
+      "yil": 1924,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG",
+      "lisans": "Public domain"
+    }
+  }
+}
