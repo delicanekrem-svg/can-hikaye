@@ -1,0 +1,15 @@
+{
+  "tarih": "2027-01-01",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "kutlama",
+      "baslik": "Yeni Yılınız Kutlu Olsun",
+      "mesaj": "Yeni yılın sağlık, mutluluk ve güzel başlangıçlarla dolu olmasını dileriz."
+    },
+    "canwedding": {
+      "tur": "kutlama",
+      "baslik": "Yeni Yılınız Kutlu Olsun",
+      "mesaj": "Yeni yılın sağlık, mutluluk ve güzel başlangıçlarla dolu olmasını dileriz."
+    }
+  }
+}
