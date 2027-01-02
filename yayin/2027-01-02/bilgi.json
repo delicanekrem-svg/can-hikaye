@@ -1,0 +1,33 @@
+{
+  "tarih": "2027-01-02",
+  "markalar": {
+    "canbasimevi": {
+      "tur": "gecmiste_bugun",
+      "id": 2,
+      "dosya": "Louis Daguerre 2.jpg",
+      "tarih": "2 OCAK 1839",
+      "baslik": "Louis Daguerre, Ay'ın ilk fotoğrafını çekti.",
+      "aciklama": "Fotoğrafın mucitlerinden olan Fransız fotoğrafçı, uzay fotoğrafçılığında tarihi bir adım attı.",
+      "kaynak": "Görsel · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Fotoğrafın mucitlerinden biri olan Fransız fotoğrafçı Louis Daguerre, Ay'ın ilk fotoğrafını çekti.",
+      "yil": 1839,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Louis_Daguerre_2.jpg",
+      "lisans": "Public domain"
+    },
+    "canwedding": {
+      "tur": "gecmiste_bugun",
+      "id": 11,
+      "dosya": "Charlie Chaplin portrait Getty 1739411952.jpg",
+      "tarih": "2 OCAK 1975",
+      "baslik": "Charlie Chaplin'e İngiltere'de Sir unvanı verildi.",
+      "aciklama": "Sinema dünyasının unutulmaz ismi Şarlo, Birleşik Krallık tarafından şövalyelik unvanıyla onurlandırıldı.",
+      "kaynak": "Görsel: Strauss-Peyton Studio · Public domain · Wikimedia Commons",
+      "sablon": "buyuk_yil",
+      "olay": "Charlie Chaplin'e (Şarlo), Birleşik Krallık'ta \"Sir\" unvanı verildi.",
+      "yil": 1975,
+      "gorsel_sayfasi": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+      "lisans": "Public domain"
+    }
+  }
+}
